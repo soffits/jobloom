@@ -24,7 +24,7 @@ class JobLoomError(Exception):
     def payload(self) -> dict[str, object]:
         body: dict[str, object] = {"error": {"code": self.code, "message": self.message}}
         if self.hint:
-            body["error"]["hint"] = self.hint  # type: ignore[index]
+            body["error"]["hint"] = self.hint  # type: ignore
         return body
 
 
