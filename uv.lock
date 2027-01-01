@@ -710,7 +710,7 @@ wheels = [
 
 [[package]]
 name = "python-jobspy"
-version = "1.5.0"
+version = "1.5.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
@@ -720,9 +720,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0e/56/f70766c889942ce09dc9c623e5f136128b3b05587fb14eea1f27fd41b8b0/python_jobspy-1.5.0.tar.gz", hash = "sha256:d02853f3f958d916ed9ffcb049557b209f5c09498732be6bf7adee8a9a4f2d4c", size = 60454, upload-time = "2026-11-20T18:31:14.691Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/f0/d1562e6b188e81a700e8abcfa3542054253680723bc42061cb6cce32a078/python_jobspy-1.5.1.tar.gz", hash = "sha256:d5b7aca0844c7072b1e88954a332ac4ac3e2163a551c2b6c168cca19dbde469b", size = 60962, upload-time = "2026-12-28T22:54:53.469Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/17/cd/c7c1b8d208b43fbcc4ec9dc5bcc3f49dc251abd4bf686be1d2324f871adc/python_jobspy-1.5.0-py3-none-any.whl", hash = "sha256:83deebd0e50493cec0f2211b522a341a161b70db208e935806b2c6802f13d053", size = 74521, upload-time = "2026-11-20T18:31:13.483Z" },
+    { url = "https://files.pythonhosted.org/packages/5e/7e/41c9673861cca2030c65a70c39d74e50317d984580aa40228707f003b399/python_jobspy-1.5.1-py3-none-any.whl", hash = "sha256:fae7c32192a22ecc7d290297a564b4f050ba86c81215a8d5a37e313ef002cfd5", size = 75023, upload-time = "2026-12-28T22:54:52.543Z" },
 ]
 
 [[package]]
